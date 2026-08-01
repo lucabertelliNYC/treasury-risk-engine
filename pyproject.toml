@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treasury-risk-engine"
+version = "1.0.0"
+description = "Treasury portfolio risk, curve scenarios and P&L attribution engine"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23", "pandas>=2.0", "scipy>=1.10", "PyYAML>=6.0",
+  "plotly>=5.18", "streamlit>=1.30", "reportlab>=4.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+treasury-risk = "treasury_risk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

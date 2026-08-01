@@ -1,0 +1,14 @@
+currency: USD
+description: Synthetic portfolio of generic fixed-rate U.S. Treasury-style cash flows; not specific traded CUSIPs.
+day_count: ACT/ACT
+coupon_frequency: 2
+positions:
+  - {instrument_id: SYN-2Y, face_value: 1000, coupon: 0.0425, issue_date: 2024-06-30, maturity_date: 2027-06-30, quantity: 1800, maturity_bucket: short}
+  - {instrument_id: SYN-3Y, face_value: 1000, coupon: 0.0400, issue_date: 2023-12-31, maturity_date: 2028-12-31, quantity: 1400, maturity_bucket: short}
+  - {instrument_id: SYN-5Y, face_value: 1000, coupon: 0.04125, issue_date: 2023-06-30, maturity_date: 2030-06-30, quantity: 2200, maturity_bucket: intermediate}
+  - {instrument_id: SYN-7Y, face_value: 1000, coupon: 0.04375, issue_date: 2023-12-31, maturity_date: 2032-12-31, quantity: 1750, maturity_bucket: intermediate}
+  - {instrument_id: SYN-10Y, face_value: 1000, coupon: 0.0450, issue_date: 2022-06-30, maturity_date: 2035-06-30, quantity: 2600, maturity_bucket: intermediate}
+  - {instrument_id: SYN-15Y, face_value: 1000, coupon: 0.04625, issue_date: 2020-12-31, maturity_date: 2040-12-31, quantity: 900, maturity_bucket: long}
+  - {instrument_id: SYN-20Y, face_value: 1000, coupon: 0.0475, issue_date: 2021-06-30, maturity_date: 2045-06-30, quantity: 1300, maturity_bucket: long}
+  - {instrument_id: SYN-30Y, face_value: 1000, coupon: 0.04875, issue_date: 2020-12-31, maturity_date: 2055-12-31, quantity: 1100, maturity_bucket: long}
+

@@ -1,0 +1,14 @@
+scenarios:
+  parallel_up_25: {type: parallel, bp: 25}
+  parallel_down_25: {type: parallel, bp: -25}
+  parallel_up_50: {type: parallel, bp: 50}
+  parallel_down_50: {type: parallel, bp: -50}
+  parallel_up_100: {type: parallel, bp: 100}
+  parallel_down_100: {type: parallel, bp: -100}
+  bear_steepener: {type: nodes, shocks_bp: {0.0833: 10, 2: 20, 5: 35, 10: 50, 30: 75}}
+  bull_steepener: {type: nodes, shocks_bp: {0.0833: -75, 2: -60, 5: -40, 10: -25, 30: -10}}
+  bear_flattener: {type: nodes, shocks_bp: {0.0833: 75, 2: 60, 5: 40, 10: 25, 30: 10}}
+  bull_flattener: {type: nodes, shocks_bp: {0.0833: -10, 2: -20, 5: -35, 10: -50, 30: -75}}
+  butterfly: {type: nodes, shocks_bp: {0.0833: 25, 2: 10, 5: -35, 10: -40, 30: 25}}
+  inversion: {type: nodes, shocks_bp: {0.0833: 100, 2: 80, 5: 35, 10: -10, 30: -40}}
+

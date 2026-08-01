@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+    "file": "treasury_yield_curve_2022.csv",
+    "extracted_at": "2026-07-31T19:56:47.110653+00:00",
+    "sha256": "c33cb2758e5e34c2c23b7ab759d18681091860f3f9e5960112859f64f31cd814"
+  },
+  {
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv",
+    "file": "treasury_yield_curve_2023.csv",
+    "extracted_at": "2026-07-31T19:56:55.443859+00:00",
+    "sha256": "edb7f3904e11dcaa502cdcc03ad9b1b16c893802d166ce9bc5fa1118251249d4"
+  },
+  {
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_yield_curve&field_tdr_date_value=2024&page&_format=csv",
+    "file": "treasury_yield_curve_2024.csv",
+    "extracted_at": "2026-07-31T19:57:05.979560+00:00",
+    "sha256": "6775840b76cd7fd41121f61d6f6c60184eca6b2ba49954ec7372c463cbeef34d"
+  },
+  {
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv",
+    "file": "treasury_yield_curve_2025.csv",
+    "extracted_at": "2026-07-31T19:57:14.608793+00:00",
+    "sha256": "cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5"
+  },
+  {
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+    "file": "treasury_yield_curve_2026.csv",
+    "extracted_at": "2026-07-31T19:57:23.844403+00:00",
+    "sha256": "3256977b59462c15471dc82e69dfcd0b0d6d5413b8edd7f955930626382ce8fd"
+  }
+]

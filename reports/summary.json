@@ -1,0 +1,101 @@
+{
+  "as_of_date": "2026-07-31",
+  "prior_date": "2026-07-30",
+  "data_start": "2022-01-03",
+  "data_end": "2026-07-31",
+  "complete_curve_dates": 1144,
+  "raw_observations": 15267,
+  "portfolio_market_value_usd": 12832558.627571458,
+  "portfolio_dv01_usd_per_bp": 8134.505832465837,
+  "bucket_dv01": {
+    "short": 487.6288259868602,
+    "intermediate": 3678.4300426693535,
+    "long": 3968.446963809623
+  },
+  "key_rate_dv01": {
+    "2.0": 784.4807938283168,
+    "5.0": 1055.8902635106733,
+    "7.0": 1282.1961680249785,
+    "10.0": 2362.6777637743744,
+    "20.0": 1900.325344808698,
+    "30.0": 633.3192888202859
+  },
+  "worst_scenario": "parallel_up_100",
+  "worst_scenario_pnl_usd": -768113.116890358,
+  "scenario_totals": {
+    "parallel_up_25": -200409.1175732652,
+    "parallel_down_25": 206401.36738025013,
+    "parallel_up_50": -395075.3337486091,
+    "parallel_down_50": 419057.9428165841,
+    "parallel_up_100": -768113.116890358,
+    "parallel_down_100": 864261.7351257481,
+    "bear_steepener": -374136.2027391339,
+    "bull_steepener": 243179.2293386808,
+    "bear_flattener": -237405.38273546813,
+    "bull_flattener": 408668.9959130805,
+    "butterfly": 172914.93843335396,
+    "inversion": -32477.41675374576,
+    "historical_2023-03-10_2023-03-13": 150289.95895046144,
+    "historical_2022-06-10_2022-06-13": -222075.23601036455
+  },
+  "pnl_attribution_60_observations": {
+    "actual_pnl": -121930.67378446161,
+    "carry": 403320.71478826075,
+    "rolldown": -259584.8166877376,
+    "curve_movement": -252040.1440758999,
+    "nonlinear": -13626.427809084873,
+    "residual": 1.793409865058493e-11
+  },
+  "parallel_hedge": {
+    "instrument": "SYN-10Y",
+    "quantity": -11122.298335295032,
+    "market_value": -11009247.242109025,
+    "post_dv01": 0.0,
+    "stress_before": -768113.116890358,
+    "stress_after": 12460.18735518551
+  },
+  "key_rate_hedge": {
+    "instruments": [
+      "SYN-2Y",
+      "SYN-5Y",
+      "SYN-10Y",
+      "SYN-30Y"
+    ],
+    "quantities": {
+      "SYN-2Y": -3588.123837586399,
+      "SYN-5Y": -3731.0646335607344,
+      "SYN-10Y": -4340.369406947039,
+      "SYN-30Y": -2284.179896331274
+    },
+    "market_value": -13769767.751477458,
+    "pre_norm": 3601.2383052094865,
+    "post_norm": 1027.3612718740924,
+    "residual": {
+      "2.0": 0.0008654691440597162,
+      "5.0": 2.2211345843909385,
+      "7.0": 38.34867498304561,
+      "10.0": -9.639615394253724,
+      "20.0": 767.5098291753411,
+      "30.0": -681.7854270725477
+    },
+    "stress_before": -768113.116890358,
+    "stress_after": -6271.127433227026
+  },
+  "metrics": {
+    "total_dv01": 8134.505832465837,
+    "short_dv01": 487.6288259868602,
+    "intermediate_dv01": 3678.4300426693535,
+    "long_dv01": 3968.446963809623,
+    "maximum_stress_loss": 768113.116890358,
+    "long_end_concentration": 0.24376831400127755,
+    "unexplained_pnl_pct": 1.397546597765198e-18,
+    "single_position_concentration": 0.20055023532442187
+  },
+  "breaches": [],
+  "model_comparison": {
+    "nelson_siegel_zero_rmse": 0.0009398923172603847,
+    "max_abs_price_difference": 14.847210709860292
+  },
+  "bump_bp": 1.0,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+}

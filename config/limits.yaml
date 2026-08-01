@@ -1,0 +1,11 @@
+description: Demonstrative internal limits only; not investment or regulatory limits.
+limits:
+  total_dv01: {operator: max_abs, value: 14000, severity: high}
+  short_dv01: {operator: max_abs, value: 1500, severity: medium}
+  intermediate_dv01: {operator: max_abs, value: 6500, severity: high}
+  long_dv01: {operator: max_abs, value: 8000, severity: high}
+  maximum_stress_loss: {operator: max_abs, value: 1000000, severity: critical}
+  long_end_concentration: {operator: max, value: 0.40, severity: high}
+  unexplained_pnl_pct: {operator: max_abs, value: 0.0001, severity: medium}
+  single_position_concentration: {operator: max, value: 0.25, severity: high}
+
